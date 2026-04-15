@@ -1,10 +1,4 @@
 # CSL7110 Assignment 4 — Clustering, Web Search, and PageRank
-
-**Student:** Akash Bhardwaj
-**Roll No:** M25DE1015
-**Course:** CSL7110 — Big Data Analytics
-**Institute:** IIIT Delhi, 2025
-
 ---
 
 ## Repository Structure
@@ -172,13 +166,3 @@ If you still see `kubernetes.docker.internal` errors, comment out that line in
 4. Cell 19 stops the Spark session — re-run Cell 1 if you need to rerun anything
 
 ---
-
-## Known Issues & Fixes Applied
-
-| Cell | Issue | Fix |
-|---|---|---|
-| 3, 4, 5 | `AttributeError: Vectors has no attribute sqdist` | Replaced with `.squared_distance()` instance method |
-| 1 | `Python worker failed to connect back` | Added `spark.executor.host=127.0.0.1` |
-| 16 | Hanging after `Nodes: 100` printed | Switched to driver-side PageRank iteration |
-| 16 | `HADOOP_HOME unset` on setCheckpointDir | Removed HDFS checkpointing |
-| 16 | `localCheckpoint() returns None` | Dropped reassignment; used driver-side approach |
